@@ -1,0 +1,24 @@
+{
+  "name": "iCE40 FPGA Toolchain",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "."
+  },
+  "remoteUser": "fpga",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "mshr-h.veriloghdl",
+        "ms-python.python",
+        "lramseyer.vaporview",
+        "surfer-project.surfer",
+        "hediet.vscode-drawio",
+        "tomoki1207.pdf",
+        "stephanvs.dot",
+        "danielroedl.meld-diff",
+        "bmpenuelas.waveform-render",
+        "SimonSiefke.svg-preview"
+      ]
+    }
+  }
+}
